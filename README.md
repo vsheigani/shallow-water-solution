@@ -167,27 +167,9 @@ source .venv/bin/activate  # macOS/Linux
 
 ## Usage
 
-### Running with uv
-
-Run the Jupyter notebook using `uv`:
-
-```bash
-uv run jupyter notebook Numerical_Modeling_As4.ipynb
-```
-
-Or start Jupyter Lab:
-
-```bash
-uv run jupyter lab
-```
-
 ### Running with activated virtual environment
 
-If you've activated the virtual environment:
-
-```bash
-jupyter notebook Numerical_Modeling_As4.ipynb
-```
+Open the notebook using Juputer-Notebook or VScode with the Jupyter notebook extension
 
 ### Notebook Structure
 
